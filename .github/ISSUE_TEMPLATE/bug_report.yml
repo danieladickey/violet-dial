@@ -1,13 +1,13 @@
 name: Bug report
-description: Something in Violet Dial doesn't work right.
+description: Something in Violet Dial is not working.
+title: "Bug: "
 labels: [bug]
 body:
   - type: input
     id: version
     attributes:
-      label: Version
-      description: ⋯ menu > About Violet Dial.
-      placeholder: "2.4.6"
+      label: Violet Dial version
+      description: Find it in ⋯ > About.
     validations:
       required: true
   - type: dropdown
@@ -23,22 +23,18 @@ body:
     id: what
     attributes:
       label: What happened
-      description: Please leave out callers' names and phone numbers.
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
       label: Steps to make it happen
-      placeholder: |
-        1.
-        2.
-        3.
-    validations:
-      required: true
   - type: textarea
     id: expected
     attributes:
       label: What you expected
-    validations:
-      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or log
+      description: Remove caller names and numbers first.
