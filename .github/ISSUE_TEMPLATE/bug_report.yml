@@ -1,0 +1,44 @@
+name: Bug report
+description: Something in Violet Dial doesn't work right.
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: ⋯ menu > About Violet Dial.
+      placeholder: "2.4.6"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Windows or Linux
+      options:
+        - Windows
+        - Linux
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Please leave out callers' names and phone numbers.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true

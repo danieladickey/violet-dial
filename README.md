@@ -11,6 +11,7 @@ A small desktop window for the RyTel web phone, with real call pop-ups, music th
 - [Good to know](#good-to-know)
 - [Privacy](#privacy)
 - [Trouble?](#trouble)
+- [Report a bug](#report-a-bug)
 - [What it works with](COMPATIBILITY.md)
 
 ## Install on Windows (1 minute)
@@ -135,6 +136,10 @@ Violet Dial writes your calls (who, when, how long, hold, transfers, line proble
 
 - **Says Unregistered:** connect your headset, close other web phones, then **⋯** > **Refresh**.
 - **No call pop-ups:** turn off Do not disturb, then (Windows) **Settings** > **Send a test pop-up**.
-- **A bug, or an idea?** Open an [issue](https://github.com/danieladickey/violet-dial/issues) (needs a free GitHub account), or email danieladickey@gmail.com.
+- **A bug, or an idea?** See [Report a bug](#report-a-bug).
+
+## Report a bug
+
+Open an issue here (needs a GitHub account: https://github.com/danieladickey/violet-dial/issues/new/choose), or email danieladickey@gmail.com.
 
 © 2026 Violet Services LLC. Read the [license](LICENSE.txt) (also in the app: ⋯ menu > About). The source code isn't published here.
