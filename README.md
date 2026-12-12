@@ -124,6 +124,7 @@ Violet Dial writes your calls (who, when, how long, hold, transfers, line proble
 - It updates itself: it checks when it opens, downloads quietly, and swaps in the new version the next time it opens.
 - Click the **⋯** button on the blue title bar: **Features** shows what it does, **Help** has quick fixes, **Settings** has the rest.
 - What it has been tested with (Windows, Linux, softphones, AI helpers): [COMPATIBILITY.md](COMPATIBILITY.md).
+- Off the phone queue? **⋯** > **Direct calls only** keeps queue and shared-line calls silent. Calls to your own extension and transfers to you still ring.
 - Close any other RyTel web phone (browser tab, another copy) first. RyTel allows one at a time.
 
 ## Privacy
