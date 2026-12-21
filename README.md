@@ -21,12 +21,12 @@ A small desktop window for the RyTel web phone, with real call pop-ups, music th
 3. Copy this whole line, paste it into the PowerShell window (right-click pastes), and press **Enter**:
 
 ```
-powershell -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/danieladickey/violet-dial/main/install.ps1 | iex"
+powershell -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; irm https://raw.githubusercontent.com/danieladickey/violet-dial/main/install.ps1 -OutFile $env:TEMP\vd-install.ps1; & $env:TEMP\vd-install.ps1"
 ```
 
-It downloads the latest Violet Dial, checks it, adds Start menu and Desktop shortcuts, and opens it. You can read the script first: [install.ps1](install.ps1). Run it again any time to update.
+It downloads the latest Violet Dial, checks it, adds Start menu and Desktop shortcuts, and opens it. You can read the script first: [install.ps1](install.ps1). Run it again any time to update. If the line fails or shows an error, do it by hand instead: download **VioletDial.exe** from the [latest release](https://github.com/danieladickey/violet-dial/releases/latest) (see "Prefer to do it by hand?" below).
 
-4. Log in with your RyTel login: your extension `@` your company (like `1000@air2data`) and your RyTel password. Say yes to "Save password?" and it logs in for you from then on.
+4. Log in with your RyTel login: your extension `@` your company (like `1000@air2data`) and your RyTel password. Choose **Save** when Violet Dial asks "Save your RyTel password in Violet Dial?" and it logs in for you from then on. Said **Not now**? It asks again the next time you log in by hand.
 5. *(Optional)* Turn on the live call transcript: [Step 5](#step-5-optional-live-call-transcript).
 6. *(Optional)* Connect an AI helper: [Step 6](#step-6-optional-use-it-with-an-ai-helper).
 
@@ -58,7 +58,7 @@ sudo apt install playerctl pulseaudio-utils
 
 ## Step 5 (optional): Live call transcript
 
-Read [Privacy](#privacy) first: it's off until you turn it on. It needs Whisper, a free speech-to-text program (about 160 MB, not bundled). Open **Settings** > **AI helper** and click **Install Whisper**; it downloads and checks everything. On Linux it builds Whisper first (a few minutes), so run `sudo apt install build-essential cmake curl` once before clicking. Pick **Better for accents** there if callers are hard to understand, and use **My words** to add names and terms it should expect. It uses [whisper.cpp](https://github.com/ggml-org/whisper.cpp) (MIT license) and its English model; it all stays on your computer.
+Read [Privacy](#privacy) first: it's off until you turn it on. It needs Whisper, a free speech-to-text program (about 160 MB, not bundled). Open **Settings** > **AI helper** and click **Install Whisper**; it downloads and checks everything. On Linux it builds Whisper first (a few minutes), so run `sudo apt install build-essential cmake curl` once before clicking. Pick **Better for accents** there if callers are hard to understand, and use **My words** to add names and terms it should expect. It uses [whisper.cpp](https://github.com/ggml-org/whisper.cpp) (MIT license) and its English model; it all stays on your computer. Since 2.4.8 it also adds a 57 MB language model that tells your AI helper when a caller speaks Spanish (if Whisper was already installed, the same button says **Add the language model**). Turn on **Spanish caller translation** there too, and a Spanish-speaking caller's words are written in Spanish so your AI helper can translate them.
 
 You can also run the script yourself instead of using the button.
 
