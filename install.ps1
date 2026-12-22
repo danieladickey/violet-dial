@@ -14,7 +14,13 @@ $latest = Invoke-RestMethod "https://raw.githubusercontent.com/$repo/main/latest
 New-Item -ItemType Directory -Force $folder | Out-Null
 
 $running = Get-Process -Name VioletDial -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $exe }
-if ($running) { Write-Host 'Violet Dial is open. Closing it to update...'; $running | ForEach-Object { [void]$_.CloseMainWindow() }; Start-Sleep 5 }
+if ($running) {
+    Write-Host 'Violet Dial is open. Closing it to update...'
+    $q = $null  # hidden in the tray, it has no window to close: ask it to quit
+    if ([Threading.EventWaitHandle]::TryOpenExisting('Local\VioletDial-quit', [ref]$q)) { [void]$q.Set() }
+    $running | ForEach-Object { [void]$_.CloseMainWindow() }
+    Start-Sleep 5
+}
 
 Write-Host "Downloading Violet Dial $($latest.version) (about 55 MB)..."
 $part = "$exe.part"
