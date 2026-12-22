@@ -1,6 +1,6 @@
 # Violet Dial
 
-A small desktop window for the RyTel web phone, with real call pop-ups, music that pauses for calls, and files your AI helper can read. For Windows and Linux. Not affiliated with or endorsed by RyTel. [License](LICENSE.txt).
+A small desktop window for the web softphone, with real call pop-ups, music that pauses for calls, and files your AI helper can read. For Windows and Linux. Not affiliated with or endorsed by the phone service. [License](LICENSE.txt).
 
 ## Contents
 
@@ -16,7 +16,7 @@ A small desktop window for the RyTel web phone, with real call pop-ups, music th
 
 ## Install on Windows (1 minute)
 
-1. **Plug in your headset first.** RyTel only offers your microphone when the app opens if it's already connected. (If you forget, pick it later in Settings > Sound.)
+1. **Plug in your headset first.** the phone service only offers your microphone when the app opens if it's already connected. (If you forget, pick it later in Settings > Sound.)
 2. Press the **Windows key**, type **PowerShell**, and press **Enter**.
 3. Copy this whole line, paste it into the PowerShell window (right-click pastes), and press **Enter**:
 
@@ -26,7 +26,7 @@ powershell -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::Security
 
 It downloads the latest Violet Dial, checks it, adds Start menu and Desktop shortcuts, and opens it. You can read the script first: [install.ps1](install.ps1). Run it again any time to update. If the line fails or shows an error, do it by hand instead: download **VioletDial.exe** from the [latest release](https://github.com/danieladickey/violet-dial/releases/latest) (see "Prefer to do it by hand?" below).
 
-4. Log in with your RyTel login: your extension `@` your company (like `1000@air2data`) and your RyTel password. Choose **Save** when Violet Dial asks "Save your RyTel password in Violet Dial?" and it logs in for you from then on. Said **Not now**? It asks again the next time you log in by hand.
+4. Log in with your phone login: your extension `@` your company (like `1000@yourcompany`) and your phone password. Choose **Save** when Violet Dial asks "Save your phone password in Violet Dial?" and it logs in for you from then on. Said **Not now**? It asks again the next time you log in by hand.
 5. *(Optional)* Turn on the live call transcript: [Step 5](#step-5-optional-live-call-transcript).
 6. *(Optional)* Connect an AI helper: [Step 6](#step-6-optional-use-it-with-an-ai-helper).
 
@@ -38,7 +38,7 @@ Needs Windows 10 or 11 (64-bit). Nothing else to install.
 
 Linux has the same features and version number as Windows, and both come out together. It passed its automated tests on Ubuntu 24.04 but hasn't been used on a real call yet. Tell Daniel what breaks.
 
-1. **Plug in your headset first.** RyTel only offers your microphone when the app opens if it's already connected. (If you forget, pick it later in Settings > Sound.)
+1. **Plug in your headset first.** the phone service only offers your microphone when the app opens if it's already connected. (If you forget, pick it later in Settings > Sound.)
 2. Download **violet-dial-x.y.z-x86_64.AppImage** from the [latest release](https://github.com/danieladickey/violet-dial/releases/latest).
 3. Put it somewhere permanent (like `~/Apps/`) and make it runnable: right-click > Properties > **Executable as Program**, or run this in a terminal:
 
@@ -125,7 +125,7 @@ Violet Dial writes your calls (who, when, how long, hold, transfers, line proble
 - Click the **☰** button on the blue title bar: **Features** shows what it does, **Help** has quick fixes, **Settings** has the rest.
 - What it has been tested with (Windows, Linux, softphones, AI helpers): [COMPATIBILITY.md](COMPATIBILITY.md).
 - Off the phone queue? **☰** > **Direct calls only** keeps queue and shared-line calls silent. Calls to your own extension and transfers to you still ring.
-- Close any other RyTel web phone (browser tab, another copy) first. RyTel allows one at a time.
+- Close any other web softphone (browser tab, another copy) first. the phone service allows one at a time.
 
 ## Privacy
 
