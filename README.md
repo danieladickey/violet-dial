@@ -100,7 +100,7 @@ The scripts: [install-whisper.ps1](install-whisper.ps1), [install-whisper.sh](in
 
 Violet Dial writes your calls (who, when, how long, hold, transfers, line problems) to files on your computer. Any AI that can read files on your computer can use them: Claude Code, Codex CLI, Gemini CLI, and similar. Web chats (claude.ai, ChatGPT in a browser) can't.
 
-1. In Violet Dial, open **⋯** > **Help** > **Using an AI helper?** and click **Copy that**.
+1. In Violet Dial, open **☰** > **Help** > **Using an AI helper?** and click **Copy that**.
 2. Paste it into your AI once. It reads like this (with your own user name in place of `<you>`):
 
    Windows:
@@ -122,9 +122,9 @@ Violet Dial writes your calls (who, when, how long, hold, transfers, line proble
 ## Good to know
 
 - It updates itself: it checks when it opens, downloads quietly, and swaps in the new version the next time it opens.
-- Click the **⋯** button on the blue title bar: **Features** shows what it does, **Help** has quick fixes, **Settings** has the rest.
+- Click the **☰** button on the blue title bar: **Features** shows what it does, **Help** has quick fixes, **Settings** has the rest.
 - What it has been tested with (Windows, Linux, softphones, AI helpers): [COMPATIBILITY.md](COMPATIBILITY.md).
-- Off the phone queue? **⋯** > **Direct calls only** keeps queue and shared-line calls silent. Calls to your own extension and transfers to you still ring.
+- Off the phone queue? **☰** > **Direct calls only** keeps queue and shared-line calls silent. Calls to your own extension and transfers to you still ring.
 - Close any other RyTel web phone (browser tab, another copy) first. RyTel allows one at a time.
 
 ## Privacy
@@ -135,11 +135,11 @@ Violet Dial writes your calls (who, when, how long, hold, transfers, line proble
 
 ## Trouble?
 
-- **Says Unregistered:** connect your headset, close other web phones, then **⋯** > **Refresh**.
+- **Says Unregistered:** connect your headset, close other web phones, then **☰** > **Refresh**.
 - **No call pop-ups:** turn off Do not disturb, then (Windows) **Settings** > **Send a test pop-up**.
 
 ## Report a bug or idea
 
 Open an issue: https://github.com/danieladickey/violet-dial/issues/new/choose (needs a free GitHub account), or email danieladickey@gmail.com.
 
-© 2026 Violet Services LLC. Read the [license](LICENSE.txt) (also in the app: ⋯ menu > About). The source code isn't published here.
+© 2026 Violet Services LLC. Read the [license](LICENSE.txt) (also in the app: ☰ menu > About). The source code isn't published here.
