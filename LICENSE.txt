@@ -20,5 +20,5 @@ Violet Dial License
 
 6. Third-party parts. Violet Dial includes third-party components under their
    own licenses; see Third-party notices in About. Violet Dial is not made
-   by, affiliated with, or endorsed by RyTel or any other company it works
-   with. It needs your own RyTel account.
+   by, affiliated with, or endorsed by RyTel or any other company it works with.
+   RyTel is a trademark of its owner. It needs your own phone account.
