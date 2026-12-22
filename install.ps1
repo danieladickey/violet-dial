@@ -1,6 +1,7 @@
 # Installs Violet Dial for Windows: downloads the latest VioletDial.exe, checks it, adds Start menu and Desktop shortcuts, and opens it.
 # Run (copy this whole line into PowerShell):
-#   powershell -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/danieladickey/violet-dial/main/install.ps1 | iex"
+#   powershell -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; irm https://raw.githubusercontent.com/danieladickey/violet-dial/main/install.ps1 -OutFile $env:TEMP\vd-install.ps1; & $env:TEMP\vd-install.ps1"
+# (It saves this script to a file first and then runs it, instead of piping it into iex: that failed on one network (empty reply). If it still fails, download VioletDial.exe from the latest release page.)
 # Safe to run again: it updates to the latest version. Nothing else on your PC is changed. To remove it, delete the folder below and the shortcuts.
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
@@ -32,4 +33,4 @@ if (-not $env:VIOLETDIAL_NO_SHORTCUTS) {
 }
 Write-Host "Installed Violet Dial $($latest.version) in $folder."
 if (-not $env:VIOLETDIAL_NO_START) { Start-Process $exe; Write-Host 'Opening it now. Log in with your RyTel login (like 1000@air2data), and connect your headset.' }
-Write-Host 'Want the live call transcript? In Violet Dial: the ... menu > Settings > AI helper > Install Whisper.'
+Write-Host 'Want the live call transcript? In Violet Dial: the menu button (three lines) > Settings > AI helper > Install Whisper.'
