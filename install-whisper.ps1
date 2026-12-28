@@ -1,5 +1,5 @@
 # Installs what Violet Dial's live call transcript needs (Whisper speech-to-text), then you turn the transcript on in
-# Violet Dial: Settings > AI helper. Safe to run again; it skips what's already there. The Install Whisper button in
+# Violet Dial: Settings > AI helper. Safe to run again; it skips what's already there. The speech-to-text helper button in
 # Violet Dial does the same thing, so you only need this script if you prefer it.
 # Run:  powershell -ExecutionPolicy Bypass -File install-whisper.ps1
 # For the "Better for accents" model, first run:  $env:WHISPER_MODEL = 'better'
@@ -36,5 +36,13 @@ else {
     Write-Host "Downloading the speech model ($size, a minute or two)..."
     Get-Checked $modelUrl "$model.part" $sha 'speech model'
     Move-Item "$model.part" $model
+}
+# The caller's language (2.4.8): a small multilingual model, heard once per call. Same file and checksum as Transcriber.cs.
+$lang = Join-Path $Folder 'ggml-base-q5_1.bin'
+if (Test-Path $lang) { Write-Host 'Language model: already installed.' }
+else {
+    Write-Host 'Downloading the language model (57 MB)...'
+    Get-Checked 'https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base-q5_1.bin' "$lang.part" '422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898' 'language model'
+    Move-Item "$lang.part" $lang
 }
 Write-Host 'Done. In Violet Dial: Settings > AI helper > turn on the live call transcript.'
