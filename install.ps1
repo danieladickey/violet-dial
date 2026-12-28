@@ -39,4 +39,4 @@ if (-not $env:VIOLETDIAL_NO_SHORTCUTS) {
 }
 Write-Host "Installed Violet Dial $($latest.version) in $folder."
 if (-not $env:VIOLETDIAL_NO_START) { Start-Process $exe; Write-Host 'Opening it now. Log in with your phone login (like 1000@yourcompany), and connect your headset.' }
-Write-Host 'Want the live call transcript? In Violet Dial: the menu button (three lines) > Settings > AI helper > Install Whisper.'
+Write-Host 'Want the live call transcript? In Violet Dial: the menu button (three dots) > Settings > AI helper > Install the speech-to-text helper.'
