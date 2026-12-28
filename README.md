@@ -27,8 +27,9 @@ powershell -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::Security
 It downloads the latest Violet Dial, checks it, adds Start menu and Desktop shortcuts, and opens it. You can read the script first: [install.ps1](install.ps1). Run it again any time to update. If the line fails or shows an error, do it by hand instead: download **VioletDial.exe** from the [latest release](https://github.com/danieladickey/violet-dial/releases/latest) (see "Prefer to do it by hand?" below).
 
 4. Log in with your phone login: your extension `@` your company (like `1000@yourcompany`) and your phone password. Choose **Save** when Violet Dial asks "Save your phone password in Violet Dial?" and it logs in for you from then on. Said **Not now**? It asks again the next time you log in by hand.
-5. *(Optional)* Turn on the live call transcript: [Step 5](#step-5-optional-live-call-transcript).
-6. *(Optional)* Connect an AI helper: [Step 6](#step-6-optional-use-it-with-an-ai-helper).
+5. *(Optional)* If your organization gave you a file, load it: **⋯** > **Settings** > **Account** > **Load organization file…**
+6. *(Optional)* Turn on the live call transcript: [Step 5](#step-5-optional-live-call-transcript).
+7. *(Optional)* Connect an AI helper: [Step 6](#step-6-optional-use-it-with-an-ai-helper).
 
 Prefer to do it by hand? Download **VioletDial.exe** from the [latest release](https://github.com/danieladickey/violet-dial/releases/latest) (ignore the "Source code" links), put it somewhere permanent (like `C:\Users\<you>\Apps\`), and double-click it. Windows may say "unknown publisher" (the app isn't code-signed yet): click **More info**, then **Run anyway**.
 
@@ -58,7 +59,7 @@ sudo apt install playerctl pulseaudio-utils
 
 ## Step 5 (optional): Live call transcript
 
-Read [Privacy](#privacy) first: it's off until you turn it on. It needs Whisper, a free speech-to-text program (about 160 MB, not bundled). Open **Settings** > **AI helper** and click **Install Whisper**; it downloads and checks everything. On Linux it builds Whisper first (a few minutes), so run `sudo apt install build-essential cmake curl` once before clicking. Pick **Better for accents** there if callers are hard to understand, and use **My words** to add names and terms it should expect. It uses [whisper.cpp](https://github.com/ggml-org/whisper.cpp) (MIT license) and its English model; it all stays on your computer. Since 2.4.8 it also adds a 57 MB language model that tells your AI helper when a caller speaks Spanish (if Whisper was already installed, the same button says **Add the language model**). Turn on **Spanish caller translation** there too, and a Spanish-speaking caller's words are written in Spanish so your AI helper can translate them.
+Read [Privacy](#privacy) first: it's off until you turn it on. It needs Whisper, a free speech-to-text program (about 160 MB, not bundled). Open **⋯** > **Settings** > **AI helper** and click **Install the speech-to-text helper**; it downloads and checks everything. On Linux it builds Whisper first (a few minutes), so run `sudo apt install build-essential cmake curl` once before clicking. Pick **Better for accents** there if callers are hard to understand, and use **My words** to add names and terms it should expect. It uses [whisper.cpp](https://github.com/ggml-org/whisper.cpp) (MIT license) and its English model; it all stays on your computer. Since 2.4.8 it also adds a 57 MB language model that tells your AI helper when a caller speaks Spanish (if Whisper was already installed, a **Download the language model** button sits under the Spanish switch). Turn on **Spanish caller translation** there too, and a Spanish-speaking caller's words are written in Spanish so your AI helper can translate them.
 
 You can also run the script yourself instead of using the button.
 
@@ -80,7 +81,7 @@ Then run the script (Linux):
 curl -fsSL https://raw.githubusercontent.com/danieladickey/violet-dial/main/install-whisper.sh | bash
 ```
 
-**Better for accents** (for example Indian or Spanish accents; about 190 MB, a little slower). Easiest: in **Settings** > **AI helper**, pick **Better for accents**, click **Install Whisper**, then **Save**. Or paste one line, then pick **Better for accents** in Settings:
+**Better for accents** (for example Indian or Spanish accents; about 190 MB, a little slower). Easiest: in **Settings** > **AI helper**, pick **Better for accents**, click **Install the speech-to-text helper**, then **Save**. Or paste one line, then pick **Better for accents** in Settings:
 
 **Windows only** (PowerShell):
 
