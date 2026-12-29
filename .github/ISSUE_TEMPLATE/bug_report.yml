@@ -10,15 +10,6 @@ body:
       description: Find it in ⋯ > About.
     validations:
       required: true
-  - type: dropdown
-    id: os
-    attributes:
-      label: Windows or Linux
-      options:
-        - Windows
-        - Linux
-    validations:
-      required: true
   - type: textarea
     id: what
     attributes:
