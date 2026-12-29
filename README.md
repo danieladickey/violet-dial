@@ -36,7 +36,7 @@ Needs Windows 10 or 11 (64-bit). Nothing else to install.
 
 ## Step 5 (optional): Live call transcript
 
-Read [Privacy](#privacy) first: it's off until you turn it on. It needs Whisper, a free speech-to-text program (about 160 MB, not bundled). Open **⋯** > **Settings** > **AI helper** and click **Install the speech-to-text helper**; it downloads and checks everything. Pick **Better for accents** there if callers are hard to understand, and use **My words** to add names and terms it should expect. It uses [whisper.cpp](https://github.com/ggml-org/whisper.cpp) (MIT license) and its English model; it all stays on your computer. Since 2.4.8 it also adds a 57 MB language model that tells your AI helper when a caller speaks Spanish (if Whisper was already installed, a **Download the language model** button sits under the Spanish switch). Turn on **Spanish caller translation** there too, and a Spanish-speaking caller's words are written in Spanish so your AI helper can translate them.
+Read [Privacy](#privacy) first: it's off until you turn it on. It needs Whisper, a free speech-to-text program (about 160 MB, not bundled). Open **⋯** > **Settings** > **AI helper** and click **Install the speech-to-text helper**; it downloads and checks everything. Pick **Better for accents** there if callers are hard to understand, and use **My words** to add names and terms it should expect. It uses [whisper.cpp](https://github.com/ggml-org/whisper.cpp) (MIT license) and its English model; it all stays on your computer. Since 2.4.8 it also adds a 57 MB language model that tells your AI helper when a caller speaks Spanish (if Whisper was already installed, a **Download the language model** button sits under the Spanish switch). Turn on **Spanish translation** there too, and a Spanish-speaking caller's words are written in Spanish so your AI helper can translate them.
 
 You can also run the script yourself instead of using the button.
 
@@ -76,7 +76,7 @@ Violet Dial writes your calls (who, when, how long, hold, transfers, line proble
 - It updates itself: it checks when it opens and once a day, downloads quietly, and restarts into the new version when you are not on a call, have left the PC alone for 10 minutes, and are outside your work hours (after 3 days, at any such quiet moment), or the next time it opens. If the new version fails to start, the old one comes back.
 - Click the **⋯** button on the blue title bar: **Features** shows what it does, **Help** has quick fixes, **Settings** has the rest.
 - What it has been tested with (Windows, softphones, AI helpers): [COMPATIBILITY.md](COMPATIBILITY.md).
-- Let people see you are on the phone: **⋯** > **Settings** > **Calls** > **Show an "on a call" light during calls** (a red border, a small badge, or both).
+- Let people see you are on the phone: **⋯** > **Settings** > **Calls** > **On-call light** (a red border, a small badge, or both).
 - Off the phone queue? **⋯** > **Direct calls only** keeps queue and shared-line calls silent. Calls to your own extension and transfers to you still ring.
 - Close any other web softphone (browser tab, another copy) first. the phone service allows one at a time.
 
