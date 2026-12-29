@@ -2,7 +2,7 @@
 
 This list only says what has actually been tried. Anything not listed is untested, not "doesn't work". It will grow as more things are tried.
 
-Last updated: 2026-12-02 (Violet Dial 2.1.1).
+Last updated: 2026-12-29 (Violet Dial 2.4.88).
 
 | Status | Meaning |
 |---|---|
@@ -17,9 +17,6 @@ Last updated: 2026-12-02 (Violet Dial 2.1.1).
 |---|---|---|
 | Windows 11 (64-bit) | ✅ Works | Used every day on real calls. |
 | Windows 10 (64-bit) | ❔ Untested | Not tried. Windows 11 already includes Microsoft WebView2, which Violet Dial uses; Windows 10 may need it installed. |
-| Ubuntu 24.04 (GNOME, 64-bit Intel/AMD) | 🧪 Partly tested | Automated tests pass from the AppImage in a virtual machine. Not used on a real call yet. The Install Whisper button hasn't been run on a machine with internet yet. |
-| Other Linux | ❔ Untested | Needs a desktop with notifications. A keyring (GNOME Keyring or KWallet) is needed to save your password. |
-| macOS | ❔ Untested | Build settings exist, but no Mac has built or run it, and no Mac download is published. |
 
 ## Softphones
 
@@ -43,7 +40,6 @@ Violet Dial writes call files and an instructions file (`AGENTS.md`) on your com
 
 | Part | Status | Notes |
 |---|---|---|
-| Live call transcript (Whisper) on Windows | ✅ Works | "Fast" quality used on real calls. "Better" (for accents) and word hints are built and tested on audio clips, but not yet judged on a real call. |
-| Live call transcript on Linux | 🧪 Partly tested | Same code, tested with a fake Whisper. |
+| Live call transcript (Whisper) | ✅ Works | "Fast" quality used on real calls. "Better" (for accents) and word hints are built and tested on audio clips, but not yet judged on a real call. |
 
 Tried something that isn't listed here? Tell Daniel, or open an issue.
