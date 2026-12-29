@@ -125,6 +125,7 @@ Violet Dial writes your calls (who, when, how long, hold, transfers, line proble
 - It updates itself: it checks when it opens and once a day, downloads quietly, and restarts into the new version when you are not on a call, have left the PC alone for 10 minutes, and are outside your work hours (after 3 days, at any such quiet moment), or the next time it opens. If the new version fails to start, the old one comes back. (Windows; the Linux beta installs it the next time it opens.)
 - Click the **⋯** button on the blue title bar: **Features** shows what it does, **Help** has quick fixes, **Settings** has the rest.
 - What it has been tested with (Windows, Linux, softphones, AI helpers): [COMPATIBILITY.md](COMPATIBILITY.md).
+- Let people see you are on the phone: **⋯** > **Settings** > **Calls** > **Red border on every screen during a call** (Windows only; Linux does not have it yet).
 - Off the phone queue? **⋯** > **Direct calls only** keeps queue and shared-line calls silent. Calls to your own extension and transfers to you still ring.
 - Close any other web softphone (browser tab, another copy) first. the phone service allows one at a time.
 
