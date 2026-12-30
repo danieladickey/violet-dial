@@ -83,7 +83,7 @@ Violet Dial writes your calls (who, when, how long, hold, transfers, line proble
 ## Privacy
 
 - Calls, names, and numbers stay on your computer, in the folder above. Violet Dial sends them nowhere. (If you use an AI helper, they go to whoever runs that AI, so use one your work allows.)
-- **Live call transcript** is off by default. When on, it writes text only (no audio is saved) for answered calls, and deletes it after 60 minutes (adjustable).
+- **Live call transcript** is off by default. When on, it writes text only (no audio is saved) for answered calls, and deletes it after 60 minutes (adjustable). While Windows Live captions is open, the caller's lines come from it; it can also pick up other sounds the PC plays during the call.
 - **Check your employer's rules and the law before turning it on.** Some states require everyone on a call to agree to a recording or transcript. Violet Dial only transcribes US numbers from one-party-consent states, but an area code is where a number was issued, not where the caller is. This is not legal advice.
 
 ## Trouble?
